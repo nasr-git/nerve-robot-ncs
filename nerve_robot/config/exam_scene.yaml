@@ -1,0 +1,30 @@
+# Examination scene for the median nerve motor conduction study.
+# Positions are in metres, in the robot base frame (panda_link0):
+#   +x in front of the robot, +y to the robot's left, +z up.
+#
+# The patient's forearm is NOT defined here any more: it comes from the
+# parametric forearm model in nerve_robot/vision.py (launch argument arm_seed),
+# shared by the camera, the planning scene, the force sensor and the
+# acquisition. The target sites are found by the camera (landmark_node).
+
+frame_id: panda_link0
+
+table:
+  size: [0.80, 0.88, 0.04]        # x, y, z
+  center: [0.45, 0.16, -0.021]    # top just below z = 0 (robot base level); edge at y = -0.28,
+                                  # where the seated patient sits with the elbow on the table
+
+camera:                           # RGB-D camera looking straight down
+  position: [0.45, 0.0, 0.85]
+
+# Display names and colours of the sites (positions come from the camera)
+sites:
+  apb:      # active recording electrode, abductor pollicis brevis (thenar)
+    label: "APB (recording)"
+    color: [1.0, 0.1, 0.1]
+  wrist:    # distal stimulation, 8 cm proximal to the active electrode
+    label: "Wrist (stim S1)"
+    color: [1.0, 0.7, 0.0]
+  elbow:    # proximal stimulation, antecubital fossa, medial to biceps tendon
+    label: "Elbow (stim S2)"
+    color: [0.1, 0.4, 1.0]

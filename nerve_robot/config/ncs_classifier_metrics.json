@@ -1,0 +1,106 @@
+{
+  "n_train_per_class": 300,
+  "n_test_per_class": 150,
+  "train_seed": 100,
+  "test_seed": 200,
+  "classifier": {
+    "accuracy": 0.945,
+    "sensitivity": {
+      "normal": 0.9266666666666666,
+      "carpal_tunnel": 0.9,
+      "demyelinating": 0.9866666666666667,
+      "axonal": 0.9666666666666667
+    },
+    "ppv": {
+      "normal": 0.9144736842105263,
+      "carpal_tunnel": 0.9926470588235294,
+      "demyelinating": 1.0,
+      "axonal": 0.8841463414634146
+    },
+    "confusion": [
+      [
+        139,
+        0,
+        0,
+        11
+      ],
+      [
+        8,
+        135,
+        0,
+        7
+      ],
+      [
+        0,
+        1,
+        148,
+        1
+      ],
+      [
+        5,
+        0,
+        0,
+        145
+      ]
+    ]
+  },
+  "rule_baseline": {
+    "accuracy": 0.6983333333333334,
+    "sensitivity": {
+      "normal": 1.0,
+      "carpal_tunnel": 0.8866666666666667,
+      "demyelinating": 0.54,
+      "axonal": 0.36666666666666664
+    },
+    "ppv": {
+      "normal": 0.6302521008403361,
+      "carpal_tunnel": 0.6616915422885572,
+      "demyelinating": 0.7641509433962265,
+      "axonal": 1.0
+    },
+    "confusion": [
+      [
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        133,
+        1,
+        0
+      ],
+      [
+        2,
+        67,
+        81,
+        0
+      ],
+      [
+        70,
+        1,
+        24,
+        55
+      ]
+    ]
+  },
+  "classes": [
+    "normal",
+    "carpal_tunnel",
+    "demyelinating",
+    "axonal"
+  ],
+  "features": [
+    "distal_latency_ms",
+    "distal_amplitude_mv",
+    "proximal_amplitude_mv",
+    "cv_m_s",
+    "amp_drop_pct",
+    "area_drop_pct",
+    "duration_ratio",
+    "distal_duration_ms",
+    "distal_area_mv_ms"
+  ],
+  "note": "Simulated data only. Performance on real patients is unknown."
+}

@@ -1,0 +1,25 @@
+# colcon build output (rebuilt with colcon build)
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# large or generated files
+*.avi
+*.webm
+*.mp4
+*.pptx
+*.odp
+nerve_exams/
+evaluation_out/
