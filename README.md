@@ -91,7 +91,7 @@ Requirements: Ubuntu 22.04, ROS 2 Humble, MoveIt 2, Python 3.10 with NumPy, SciP
 sudo apt install ros-humble-moveit ros-humble-ros2-control ros-humble-ros2-controllers \
                  python3-opencv python3-scipy python3-matplotlib
 mkdir -p ~/nerve_robot_ws/src && cd ~/nerve_robot_ws/src
-git clone https://github.com/<your-user>/<this-repo>.git .
+git clone https://github.com/YOUR-USERNAME/nerve-robot-ncs.git .
 cd ~/nerve_robot_ws
 colcon build --symlink-install
 source install/setup.bash
