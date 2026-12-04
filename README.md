@@ -1,4 +1,4 @@
-# AI-Assisted Robotic System for Standardized Peripheral Nerve Electrophysiological Assessment
+# AI-Assisted Robotic System for Standardized Peripheral Nerve Electrophysiological Assessment 
 
 A ROS 2 platform in which a robot arm performs a **median nerve motor conduction study** in a standardized way, while the clinician keeps full control. Computer vision finds the examination sites on the forearm, MoveIt 2 positions the stimulation probe, a force-guided descent keeps the electrode–skin contact constant, signal processing extracts the clinical parameters from the muscle response (CMAP), and a machine-learning model suggests a pattern as decision support.
 
